@@ -25,6 +25,8 @@
         <tomcat.version>10.1.63</tomcat.version>
         <jackson-bom.version>2.21.9</jackson-bom.version>
         <json-smart.version>2.5.2</json-smart.version>
+        <postgresql.version>42.7.15</postgresql.version>
+        <log4j2.version>2.25.6</log4j2.version>
         <java.version>${maven.compiler.release}</java.version>
         <maven.compiler.release>21</maven.compiler.release>
         <org.projectlombok.version>1.18.32</org.projectlombok.version>
